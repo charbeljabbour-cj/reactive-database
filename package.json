@@ -1,0 +1,11 @@
+{
+  "name": "reactive-database",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": ["apps/*"],
+  "scripts": {
+    "dev": "bun run --filter '*' dev",
+    "db:push": "bun run --filter backend db:push",
+    "db:migrate": "bun run --filter backend db:migrate"
+  }
+}
